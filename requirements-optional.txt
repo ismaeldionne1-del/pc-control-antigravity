@@ -1,0 +1,9 @@
+# Core PC control (mouse, keyboard, fast JPEG/PNG screenshots, windows,
+# monitors/Hz, clipboard, app launching, Gemini border overlay) uses ONLY
+# Python 3.10+ standard library and built-in Windows DLLs (zero dependencies).
+#
+# Install these optional packages to unlock Turbo UI Automation, native
+# master/per-app audio control, and CPU/RAM/disk/top-process metrics:
+comtypes>=1.4.0
+pycaw>=20240210
+psutil>=6.0.0

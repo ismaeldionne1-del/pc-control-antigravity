@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "pc-control-server": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/server/pc_control_mcp.py"
+      ],
+      "env": {
+        "PC_CONTROL_FAILSAFE": "1",
+        "PC_CONTROL_OVERLAY": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
