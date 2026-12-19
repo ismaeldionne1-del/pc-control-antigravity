@@ -1,8 +1,6 @@
 # PC Control (Windows) — Antigravity Plugin
 
-Fast, local **Windows 10/11** desktop control for **Google Antigravity** powered by a native Win32 MCP server (**24 tools**, **zero required dependencies**).
-
-Includes **Turbo UI Automation**, **native multi-monitor refresh-rate inspection**, **master & per-app audio + media keys**, **instant window snapping**, **fast JPEG screenshots**, **Unicode/AZERTY keyboard with safe clipboard auto-paste**, a **Pixel-style Gemini glowing screen border overlay**, and a **corner `(0, 0)` emergency failsafe**.
+Give **Google Antigravity** fast, native, and safe control over your **Windows 10/11** desktop — powered by a lightweight local MCP server with zero required dependencies.
 
 ---
 
@@ -109,7 +107,7 @@ By default (`rules/AGENTS.md`), simple 1–2 call actions execute directly to av
 
 ## Résumé en français
 
-**PC Control (Windows)** est un plugin Antigravity de contrôle local Windows 10/11 (**24 outils MCP**, cœur zéro dépendance). Il combine **UI Automation rapide**, **lecture native des écrans et taux de rafraîchissement (Hz)**, **audio système/par application + touches média**, **disposition de fenêtres multi-écrans**, **captures JPEG ultra-rapides**, **frappe Unicode/AZERTY avec collage sécurisé (`auto`)**, **aura lumineuse Gemini façon Google Pixel** (clics traversants, invisible aux captures) et **arrêt d'urgence `(0, 0)`**.
+**PC Control (Windows)** permet à **Google Antigravity** de prendre le contrôle de ton bureau **Windows 10/11** de façon rapide, native et sécurisée, grâce à un serveur MCP local léger et sans dépendance obligatoire.
 
 - Installer depuis GitHub : `agy plugin install https://github.com/ismaeldionne1-del/pc-control-antigravity`
 - Extras recommandés (UIA, audio, métriques) : `pip install -r requirements-optional.txt`

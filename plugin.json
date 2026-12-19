@@ -2,7 +2,7 @@
   "name": "pc-control",
   "displayName": "PC Control (Windows)",
   "version": "1.0.0",
-  "description": "Fast local Windows PC control via MCP (24 tools): UI Automation, native multi-monitor info & Hz, per-app audio & media keys, window snapping, fast JPEG screenshots, Unicode/AZERTY keyboard, safe auto-paste, and a Pixel-style Gemini screen border overlay with (0, 0) failsafe.",
+  "description": "Give Google Antigravity fast, native, and safe control over your Windows 10/11 desktop.",
   "logo": "assets/logo.svg",
   "author": "Reiver",
   "homepage": "https://github.com/ismaeldionne1-del/pc-control-antigravity#readme",
